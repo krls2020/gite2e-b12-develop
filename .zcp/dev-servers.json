@@ -1,5 +1,13 @@
 {
   "version": 1,
   "previewPortBase": 4000,
-  "servers": []
+  "servers": [
+    {
+      "name": "web",
+      "port": 3000,
+      "command": "exec node --watch server.js",
+      "cwd": ".",
+      "service": "webpool"
+    }
+  ]
 }
